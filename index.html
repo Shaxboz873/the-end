@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBoost - Mustafoyoyev Shaxboz Portfolio</title>
+    <meta name="description" content="Mustafoyoyev Shaxboz - Creative Portfolio. Web Developer & Designer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <h1 class="loading-title">
+                    <span class="letter">P</span>
+                    <span class="letter">O</span>
+                    <span class="letter">R</span>
+                    <span class="letter">T</span>
+                    <span class="letter">F</span>
+                    <span class="letter">O</span>
+                    <span class="letter">L</span>
+                    <span class="letter">I</span>
+                    <span class="letter">O</span>
+                </h1>
+                <p class="loading-subtitle">Mustafoyoyev Shaxboz</p>
+            </div>
+            <div class="loading-bar-container">
+                <div class="loading-bar" id="loadingBar"></div>
+            </div>
+            <p class="loading-text" id="loadingText">Yuklanmoqda... 0%</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <!-- Animated Background -->
+        <canvas id="c"></canvas>
+
+        <!-- Navigation -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <span class="brand-name">Mustafoyoyev Shaxboz</span>
+                    <span class="brand-subtitle">SkillBoost</span>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-background">
+                <div class="gradient-orb orb-1"></div>
+                <div class="gradient-orb orb-2"></div>
+                <div class="gradient-orb orb-3"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-label">CREATIVE PORTFOLIO</span>
+                    <h1 class="hero-title">
+                        <span class="title-line">CREATIVE</span>
+                        <span class="title-line gradient-text">PORTFOLIO</span>
+                    </h1>
+                    <p class="hero-description">
+                        Web Developer & Designer. Creating modern, responsive, and user-friendly digital experiences.
+                    </p>
+                    <div class="hero-meta">
+                        <span class="meta-item">DECEMBER / 2025</span>
+                        <span class="meta-divider">•</span>
+                        <span class="meta-item">MUSTAFOYOYEV SHAXBOZ</span>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Table of Contents -->
+        <section class="toc-section">
+            <div class="container">
+                <h2 class="section-title">TABLE OF CONTENTS</h2>
+                <div class="toc-grid">
+                    <a href="#introduction" class="toc-item">
+                        <span>01</span>
+                        <span>INTRODUCTION</span>
+                    </a>
+                    <a href="#about" class="toc-item">
+                        <span>02</span>
+                        <span>ABOUT ME</span>
+                    </a>
+                    <a href="#education" class="toc-item">
+                        <span>03</span>
+                        <span>EDUCATION</span>
+                    </a>
+                    <a href="#skills" class="toc-item">
+                        <span>04</span>
+                        <span>PERSONAL SKILL</span>
+                    </a>
+                    <a href="#experience" class="toc-item">
+                        <span>05</span>
+                        <span>EXPERIENCE</span>
+                    </a>
+                    <a href="#projects" class="toc-item">
+                        <span>06</span>
+                        <span>PROJECT PORTFOLIO</span>
+                    </a>
+                    <a href="#contact" class="toc-item">
+                        <span>07</span>
+                        <span>CONTACT</span>
+                    </a>
+                    <a href="#thankyou" class="toc-item">
+                        <span>08</span>
+                        <span>THANK YOU</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="introduction" id="introduction">
+            <div class="container">
+                <div class="intro-content">
+                    <div class="intro-image">
+                        <div class="image-placeholder"><img src="./photo_2026-02-03_16-14-21.jpg" alt=""></div>
+                    </div>
+                    <div class="intro-text">
+                        <h2 class="section-title-large">
+                            <span class="title-outline">IN</span>TRODUCTION
+                        </h2>
+                        <p class="intro-paragraph">
+                            Salom! Men Mustafoyoyev Shaxboz, zamonaviy web texnologiyalar bilan ishlaydigan dasturchi va
+                            dizaynerман.
+                            Men foydalanuvchilarga qulay, chiroyli va samarali veb-saytlar yaratishga ixtisoslashganman.
+                        </p>
+                        <p class="intro-paragraph">
+                            Har bir loyiha uchun men eng so'nggi texnologiyalar va dizayn tendentsiyalaridan
+                            foydalanaman.
+                            Mening maqsadim - mijozlarimning g'oyalarini hayotga tatbiq etish va ularning biznesini
+                            rivojlantirishga yordam berish.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-info">
+                        <span class="section-label">WHO I AM</span>
+                        <h2 class="section-title">About Me</h2>
+                        <p class="about-text">
+                            Men professional web developer va UI/UX dizaynerман. Zamonaviy texnologiyalar va
+                            kreativ yondashuvni birlashtirgan holda, ajoyib raqamli tajribalar yarataman.
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <h3 class="stat-number">6+</h3>
+                                <p class="stat-label">Projects</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="stat-number">100%</h3>
+                                <p class="stat-label">Quality</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="stat-number">24/7</h3>
+                                <p class="stat-label">Support</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-skills">
+                        <div class="skill-card">
+                            <div class="skill-icon">💻</div>
+                            <h3>Web Development</h3>
+                            <p>HTML, CSS, JavaScript, React</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Figma, Adobe XD, Responsive Design</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">⚡</div>
+                            <h3>Performance</h3>
+                            <p>Optimization, SEO, Fast Loading</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">MY JOURNEY</span>
+                    <h2 class="section-title">Education</h2>
+                    <p class="section-description">
+                        Mening ta'lim yo'lim va professional rivojlanishim
+                    </p>
+                </div>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <div class="education-icon">🎓</div>
+                        <div class="education-content">
+                            <span class="education-year">2020 - 2024</span>
+                            <h3 class="education-title">Computer Science</h3>
+                            <p class="education-school">Tashkent University of Information Technologies</p>
+                            <p class="education-description">
+                                Dasturlash, web texnologiyalar va ma'lumotlar bazasi bo'yicha chuqur bilim oldim.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="education-card">
+                        <div class="education-icon">💼</div>
+                        <div class="education-content">
+                            <span class="education-year">2023 - Present</span>
+                            <h3 class="education-title">Full Stack Development</h3>
+                            <p class="education-school">Online Courses & Certifications</p>
+                            <p class="education-description">
+                                React, Node.js, MongoDB va zamonaviy web texnologiyalar bo'yicha sertifikatlar.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="education-card">
+                        <div class="education-icon">🏆</div>
+                        <div class="education-content">
+                            <span class="education-year">2022</span>
+                            <h3 class="education-title">UI/UX Design</h3>
+                            <p class="education-school">Figma & Adobe XD Masterclass</p>
+                            <p class="education-description">
+                                Foydalanuvchi interfeysi va tajribasi dizayni bo'yicha professional ko'nikmalar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">WHAT I DO</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-description">
+                        Mening texnik ko'nikmalarim va ularning darajasi
+                    </p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5 & CSS3</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript (ES6+)</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">React.js</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">UI/UX Design</span>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Responsive Design</span>
+                            <span class="skill-percentage">92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percentage">87%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="87"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">MY CAREER</span>
+                    <h2 class="section-title">Work Experience</h2>
+                    <p class="section-description">
+                        Professional ish tajribam va yutuqlarim
+                    </p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2024 - Present</span>
+                            <h3 class="timeline-title">Freelance Web Developer</h3>
+                            <p class="timeline-company">Self-Employed</p>
+                            <p class="timeline-description">
+                                Turli mijozlar uchun zamonaviy va responsive veb-saytlar yaratish.
+                                React, HTML/CSS, JavaScript texnologiyalaridan foydalanish.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>React</span>
+                                <span>JavaScript</span>
+                                <span>UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2023 - 2024</span>
+                            <h3 class="timeline-title">Junior Frontend Developer</h3>
+                            <p class="timeline-company">Tech Solutions Uz</p>
+                            <p class="timeline-description">
+                                Jamoa bilan ishlash, loyihalarni rivojlantirish va qo'llab-quvvatlash.
+                                Modern web texnologiyalar bilan tajriba orttirish.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>Team Work</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2022 - 2023</span>
+                            <h3 class="timeline-title">Web Design Intern</h3>
+                            <p class="timeline-company">Creative Agency</p>
+                            <p class="timeline-description">
+                                UI/UX dizayn asoslari, Figma va Adobe XD bilan ishlash,
+                                mijozlar bilan muloqot qilish ko'nikmalari.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Figma</span>
+                                <span>Adobe XD</span>
+                                <span>Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">CLIENT FEEDBACK</span>
+                    <h2 class="section-title">What Clients Say</h2>
+                    <p class="section-description">
+                        Mijozlarimning fikr-mulohazalari
+                    </p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Shaxboz bilan ishlash juda yoqimli edi. U professional yondashuv va
+                            zamonaviy dizayn bilan ajoyib veb-sayt yaratdi. Tavsiya qilaman!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨‍💼</div>
+                            <div class="author-info">
+                                <h4 class="author-name">Alisher Karimov</h4>
+                                <p class="author-position">CEO, Metallom Company</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Loyihamiz o'z vaqtida va yuqori sifatda bajarildi. Shaxbozning
+                            kreativligi va texnik bilimi bizni hayratda qoldirdi."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩‍💼</div>
+                            <div class="author-info">
+                                <h4 class="author-name">Dilnoza Rahimova</h4>
+                                <p class="author-position">Founder, SkillBoost</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Responsive dizayn va tez yuklanish - bu bizning uchun juda muhim edi.
+                            Shaxboz barcha talablarimizni mukammal bajardi!"
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨‍💻</div>
+                            <div class="author-info">
+                                <h4 class="author-name">Sardor Toshmatov</h4>
+                                <p class="author-position">Manager, UzMovi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="projects-header">
+                    <span class="section-label">MY WORK</span>
+                    <h2 class="section-title">Project Portfolio</h2>
+                    <p class="section-description">
+                        Mening eng so'nggi va ajoyib loyihalarim bilan tanishing
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://shaxbozmustafoyev089-lang.github.io/metallom/" target="_blank"
+                                    class="project-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">01</span>
+                            <h3 class="project-title">Metallom</h3>
+                            <p class="project-description">Zamonaviy metall ishlab chiqarish kompaniyasi uchun veb-sayt
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://shaxbozmustafoyev089-lang.github.io/skillboost/" target="_blank"
+                                    class="project-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">02</span>
+                            <h3 class="project-title">SkillBoost</h3>
+                            <p class="project-description">Ta'lim platformasi - ko'nikmalaringizni oshiring</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">API</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://shaxboz873.github.io/uzmovi/" target="_blank" class="project-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">03</span>
+                            <h3 class="project-title">UzMovi</h3>
+                            <p class="project-description">O'zbek kinolari va seriallari platformasi</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://shaxboz873.github.io/sensorika.dom/" target="_blank"
+                                    class="project-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">04</span>
+                            <h3 class="project-title">Sensorika Dom</h3>
+                            <p class="project-description">Aqlli uy tizimlari va sensorlar uchun platforma</p>
+                            <div class="project-tags">
+                                <span class="tag">IoT</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">UI/UX</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://shaxboz873.github.io/calkulyatorr/" target="_blank"
+                                    class="project-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">05</span>
+                            <h3 class="project-title">Calculator</h3>
+                            <p class="project-description">Zamonaviy va funksional kalkulyator ilovasi</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">CSS Grid</span>
+                                <span class="tag">Responsive</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://shaxboz873.github.io/to-do-list/" target="_blank" class="project-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-number">06</span>
+                            <h3 class="project-title">To-Do List</h3>
+                            <p class="project-description">Vazifalarni boshqarish uchun qulay ilova</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">LocalStorage</span>
+                                <span class="tag">Modern UI</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <span class="section-label">GET IN TOUCH</span>
+                        <h2 class="section-title">Let's Work Together</h2>
+                        <p class="contact-text">
+                            Loyihangiz bo'yicha gaplashishga tayyorman. Menga xabar qoldiring va men tez orada javob
+                            beraman.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">📧</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>shaxboz@skillboost.uz</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📱</div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+998 XX XXX XX XX</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Tashkent, Uzbekistan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thank You Section -->
+        <section class="thankyou" id="thankyou">
+            <div class="container">
+                <div class="thankyou-content">
+                    <h2 class="thankyou-title">THANK YOU</h2>
+                    <p class="thankyou-text">Portfolio saytimni ko'rganingiz uchun rahmat!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <p>&copy; 2025 Mustafoyoyev Shaxboz. All rights reserved.</p>
+                    <p class="footer-brand">SkillBoost Portfolio</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 19V5M5 12l7-7 7 7" />
+            </svg>
+        </button>
+    </div> <!-- End of main-content -->
+
+    <script src="background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
